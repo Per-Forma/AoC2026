@@ -1,0 +1,3 @@
+# Advent of Code 2026
+
+Not much to see here folks. I didn't participate in AoC at all last year as AI and VibeCoding made it seem less interesting. I'll likley not do all the challenges this year either, but I decided to work on these the old fashioned way with me, google (-ai), and StackOverflow. Just to shake the rust off a bit. Writing code is a muscle for sure, I can tell you as much after all the googling I had to do just for Day 1!
