@@ -1,1 +1,4 @@
-1/.DS_Store
+# ignore all files named input in any directory
+*input*
+*output*
+.DS_Store
